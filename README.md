@@ -26,6 +26,7 @@ Windows なら `fonts/KleeOne-SemiBold.ttf` をダブルクリックしてイン
 
 | 公開日 | 問い | 動画 | コード |
 |---|---|---|---|
+| 2026-11-29 |  | [見る](https://youtube.com/shorts/9NzFYs3vAQw) | [`bingo-reach.py`](sims/bingo-reach.py) |
 | 2026-11-28 |  | [見る](https://youtube.com/shorts/CDhwpc3IXV4) | [`cheetah-hitoridachi.py`](sims/cheetah-hitoridachi.py) |
 | 2026-11-27 | ウミガメの卵、1万個。大人になって浜に戻るのは何匹？ | [見る](https://youtube.com/shorts/XeLPJ0ms96E) | [`umigame-tamago.py`](sims/umigame-tamago.py) |
 | 2026-11-26 | ゾウアザラシのメスの赤ちゃん。一生で、子を10頭以上産むのは何頭に1頭？ | [見る](https://youtube.com/shorts/eYd1Klj7YGA) | [`zouazarashi-mama.py`](sims/zouazarashi-mama.py) |
