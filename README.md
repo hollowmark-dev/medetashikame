@@ -26,6 +26,8 @@ Windows なら `fonts/KleeOne-SemiBold.ttf` をダブルクリックしてイン
 
 | 公開日 | 問い | 動画 | コード |
 |---|---|---|---|
+| 2026-12-01 |  | [見る](https://youtube.com/shorts/wUk3rq7dnm4) | [`shachi-osumesu.py`](sims/shachi-osumesu.py) |
+| 2026-12-01 |  | [見る](https://youtube.com/shorts/n0HP7W1d0uk) | [`kamikaze-long.py`](sims/kamikaze-long.py) |
 | 2026-11-30 |  | [見る](https://youtube.com/shorts/2sYo02oXHH8) | [`hikouki-tojo.py`](sims/hikouki-tojo.py) |
 | 2026-11-29 |  | [見る](https://youtube.com/shorts/9NzFYs3vAQw) | [`bingo-reach.py`](sims/bingo-reach.py) |
 | 2026-11-28 |  | [見る](https://youtube.com/shorts/CDhwpc3IXV4) | [`cheetah-hitoridachi.py`](sims/cheetah-hitoridachi.py) |
