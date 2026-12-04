@@ -26,6 +26,7 @@ Windows なら `fonts/KleeOne-SemiBold.ttf` をダブルクリックしてイン
 
 | 公開日 | 問い | 動画 | コード |
 |---|---|---|---|
+| 2026-12-04 | 雪の中、傘なしで100m。走る？ 歩く？ | [見る](https://youtube.com/shorts/AufEHmE_E_k) | [`yuki-hashiru.py`](sims/yuki-hashiru.py) |
 | 2026-12-03 |  | [見る](https://youtube.com/shorts/9wTaHMmq-Qc) | [`ketsueki-bonenkai.py`](sims/ketsueki-bonenkai.py) |
 | 2026-12-02 |  | [見る](https://youtube.com/shorts/R-Lb1CjP9qA) | [`hokkyokuguma-umi.py`](sims/hokkyokuguma-umi.py) |
 | 2026-12-01 |  | [見る](https://youtube.com/shorts/wUk3rq7dnm4) | [`shachi-osumesu.py`](sims/shachi-osumesu.py) |
