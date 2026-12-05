@@ -26,6 +26,8 @@ Windows なら `fonts/KleeOne-SemiBold.ttf` をダブルクリックしてイン
 
 | 公開日 | 問い | 動画 | コード |
 |---|---|---|---|
+| 2026-12-05 |  | [見る](https://youtube.com/shorts/bvQ6uDaBj9Q) | [`sanbai-long.py`](sims/sanbai-long.py) |
+| 2026-12-05 | 重さ当てクイズ。自分の勘？ みんなの答えの中央値？ | [見る](https://youtube.com/shorts/K2no_Z0IqOo) | [`omosa-ate.py`](sims/omosa-ate.py) |
 | 2026-12-04 | 雪の中、傘なしで100m。走る？ 歩く？ | [見る](https://youtube.com/shorts/AufEHmE_E_k) | [`yuki-hashiru.py`](sims/yuki-hashiru.py) |
 | 2026-12-03 |  | [見る](https://youtube.com/shorts/9wTaHMmq-Qc) | [`ketsueki-bonenkai.py`](sims/ketsueki-bonenkai.py) |
 | 2026-12-02 |  | [見る](https://youtube.com/shorts/R-Lb1CjP9qA) | [`hokkyokuguma-umi.py`](sims/hokkyokuguma-umi.py) |
