@@ -26,6 +26,7 @@ Windows なら `fonts/KleeOne-SemiBold.ttf` をダブルクリックしてイン
 
 | 公開日 | 問い | 動画 | コード |
 |---|---|---|---|
+| 2026-12-09 | ナポレオンの兵を減らしたのは、本当にロシアの冬？ | [見る](https://youtube.com/shorts/Y__ARAcWSJI) | [`napoleon-long.py`](sims/napoleon-long.py) |
 | 2026-12-06 | 100人の○×クイズ。優勝者は1人に決まる？ 全滅する？ | [見る](https://youtube.com/shorts/avcuWTn94lg) | [`marubatsu-100nin.py`](sims/marubatsu-100nin.py) |
 | 2026-12-05 |  | [見る](https://youtube.com/shorts/bvQ6uDaBj9Q) | [`sanbai-long.py`](sims/sanbai-long.py) |
 | 2026-12-05 | 重さ当てクイズ。自分の勘？ みんなの答えの中央値？ | [見る](https://youtube.com/shorts/K2no_Z0IqOo) | [`omosa-ate.py`](sims/omosa-ate.py) |

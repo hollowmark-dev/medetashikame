@@ -587,6 +587,18 @@ def preflight(log, first, probe, duration, mixer, scale=1.0):
     return problems, notes
 
 
+def video_codec_args(crf, fast=False):
+    """動画の圧縮の引数（2026-11-20 統括の試し）。既定は libx264（crf・preset medium、fast=True は veryfast）。
+    環境変数 SIM_ENCODER=nvenc のときは h264_nvenc（RTX 2060・Turing）。画質を libx264 にそろえるため cq は crf+3 を目安にし、
+    SIM_NVENC_CQ で上書きできる。既定を替えるのは統括が画質を見てOKしてから"""
+    import os
+    if os.environ.get("SIM_ENCODER", "").lower() == "nvenc":
+        cq = os.environ.get("SIM_NVENC_CQ") or str(int(crf) + 3)
+        return ["-c:v", "h264_nvenc", "-preset", "p3" if fast else "p5", "-tune", "hq", "-rc", "vbr", "-cq", cq,
+                "-b:v", "0", "-profile:v", "high", "-pix_fmt", "yuv420p"]
+    return ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", str(crf), "-preset", "veryfast" if fast else "medium"]
+
+
 def render(draw, duration, out_path, mixer, timeline=None, preview=False):
     """1920×1080・30fps・libx264 crf 20・yuv420p・aac 192k。preview=True は 960×540・15fps（同じ draw を ctx.scale(0.5) で）。
     書き出し後に timeline があれば chapters.txt も出す。10MB には縮めない"""
@@ -603,8 +615,7 @@ def render(draw, duration, out_path, mixer, timeline=None, preview=False):
         wav = out_path.with_suffix(".wav")
         mixer.write(wav, duration)
         cmd += ["-i", str(wav)]
-    cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p",
-            "-crf", "28" if preview else "20", "-preset", "veryfast" if preview else "medium"]
+    cmd += video_codec_args(28 if preview else 20, fast=preview)
     if wav:
         cmd += ["-c:a", "aac", "-b:a", "192k", "-shortest"]
     cmd += ["-movflags", "+faststart", str(out_path)]
